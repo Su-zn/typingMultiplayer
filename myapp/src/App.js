@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 import RandomWords from './components/RandomWords';
 import Results from './components/Results';
 import Timer from './components/Timer';
@@ -421,6 +422,7 @@ function App() {
           )}
         </div>
       </main>
+      <Footer />
     </div>
   );
 }
